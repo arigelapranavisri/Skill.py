@@ -1,0 +1,7 @@
+===== INVEST MORE IN =====
+jQuery | ROI: 3.06 | Risk: 1.0
+HTML | ROI: 10.0 | Risk: 0.3
+React | ROI: 9.29 | Risk: 0
+Python | ROI: 14.71 | Risk: 0
+
+===== AVOID LEARNING =====
